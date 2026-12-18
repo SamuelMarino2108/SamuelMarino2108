@@ -24,4 +24,4 @@ Trabajé en logística de última milla, y hoy uso esa experiencia para construi
 
 [Portafolio](https://samuelmarino2108.github.io/portafolio/) · [LinkedIn](https://www.linkedin.com/in/samuel-edgardo-marino-medina) · samuel.e.marino@hotmail.com
 
-🇨🇴 Español nativo · 🇺🇸 English C1 · 🇧🇷 Português intermedio
+🇨🇴 Español nativo · 🇺🇸 English C1
